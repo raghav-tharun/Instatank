@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449596442509",
+    "project_id": "instatank-81133",
+    "storage_bucket": "instatank-81133.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449596442509:android:f6ebf03cf62a2beff6dfc4",
+        "android_client_info": {
+          "package_name": "com.example.instatank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABVcUohsBtNiY3hFf-JE-hY-yiAGp42lg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
